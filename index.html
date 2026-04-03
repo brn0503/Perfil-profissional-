@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Perfil Interativo</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+text-align: center;}
+
+header, footer {
+margin: 20px;}
+
+#fotoPerfil {
+width: 150px;
+height: 150px;
+background-color: gray;
+border-radius: 50%;
+margin: 20px auto;
+}
+
+section {
+margin: 20px;}
+
+button {
+margin-top: 10px;
+padding: 8px;
+cursor: pointer;}
+
+input {
+display: block;
+margin: 10px auto;
+padding: 5px;}
+</style>
+</head>
+
+
+<body>
+<header>
+    <h1> Perfil do Usuário</h1>
+</header>
+
+<main>
+<section aria-label="Perfil">
+<figure>
+
+<div id="fotoPerfil"></div>
+<figcaption id="nome">Seu Nome</figcaption>
+</figure>
+
+<article> 
+    <p id="descricao">Esta é a descrição do perfil.</p>
+</article>
+
+<button id="btnEditar">Editar Perfil</button> 
+</section>
+
+<section id="menuEdicao" hidden aria-label="Menu de edição">
+<h2>Editar Informações</h2>
+
+<label>
+    Novo nome:
+<input type="text" id="inputNome">                                
+</label>
+<button id="btnNome">Mudar Nome</button>
+
+
+<label> 
+cor do perfil
+<input type="color" id="inputCor">
+</label>
+<button id="btnCor">Mudar Cor</button>
+
+<label>
+    Nova descricao
+ <input type="text" id="inputDescricao">
+</label>
+ <button id="btnDescricao">Mudar Descrição</button>
+ 
+ </section> 
+</main>
+    <footer>
+ <p>© 2026 - Perfil Interativo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
